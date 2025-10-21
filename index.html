@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" /> <!-- For special symbols on the cards -->
+        <title>Blackjack</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        
+        <div id="container">
+            <h1>Blackjack</h1>
+            <button id="startBttn">Start Game</button>
+            
+            <div class="cardsContainer">
+                <h2>Player's Cards</h2>
+                <div id="playerCards"></div>
+                <div>Sum: <span id="playerSum">0</span></div>
+                <div id="chips"></div>
+            </div>
+            
+            <div class="cardsContainer">
+                <h2>Dealer's Cards</h2>
+                <div id="dealerCards"></div>
+                <div>Sum: <span id="dealerSum">?</span></div>
+            </div>
+
+            <button id="continueBttn" disabled>Continue</button>
+            <button id="stopBttn" disabled>Stop</button>
+            <button id="restartBttn" disabled>Restart</button>
+            <div id="message"></div>
+            
+        </div>
+        <script src="func.js"></script>
+    </body>
+</html>
